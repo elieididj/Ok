@@ -1,13 +1,16 @@
 {
   "expo": {
-    "name": "Ok",
+    "name": "AppOk",
     "slug": "ok",
     "version": "1.0.0",
     "orientation": "portrait",
     "platforms": ["ios"],
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.elieididj.ok"
+      "bundleIdentifier": "com.elieididj.ok",
+      "infoPlist": {
+        "CFBundleDisplayName": "Ok"
+      }
     }
   }
 }
