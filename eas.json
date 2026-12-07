@@ -7,16 +7,22 @@
       "developmentClient": true,
       "distribution": "internal",
       "ios": {
-        "simulator": true
+        "simulator": true,
+        "scheme": "Ok"
       }
     },
     "preview": {
       "distribution": "internal",
       "ios": {
-        "simulator": true
+        "scheme": "Ok",
+        "buildConfiguration": "Release"
       }
     },
-    "production": {}
+    "production": {
+      "ios": {
+        "scheme": "Ok"
+      }
+    }
   },
   "submit": {
     "production": {}
